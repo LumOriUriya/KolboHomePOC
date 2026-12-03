@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /order/
+Disallow: /search
+
+Sitemap: https://lumoriuriya.github.io/KolboHomePOC/sitemap.xml
