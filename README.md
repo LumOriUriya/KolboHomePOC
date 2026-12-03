@@ -1,3 +1,3 @@
-# KolboHome – POC
+﻿# KolboHome - POC
 
-Built static site for the KolboHome store, by LumOU. The source lives in a private repo.
+Built static site for the KolboHome store, by LumOU. Source is in a private repo.
